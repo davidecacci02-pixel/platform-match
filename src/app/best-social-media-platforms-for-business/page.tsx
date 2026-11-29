@@ -17,13 +17,13 @@ export const metadata: Metadata = {
     "small business marketing guide",
   ],
   alternates: {
-    canonical: "https://platform-match.vercel.app/best-social-media-platforms-for-business",
+    canonical: "https://pace-digital-marketing-lab.vercel.app/best-social-media-platforms-for-business",
   },
   openGraph: {
     title: "Best Social Media Platforms for Business | Platform Match",
     description:
       "Discover the best social media platforms for business in 2026. Use our free decision quiz to compare Instagram, TikTok, Facebook, LinkedIn, YouTube, and Pinterest based on your audience and capacity.",
-    url: "https://platform-match.vercel.app/best-social-media-platforms-for-business",
+    url: "https://pace-digital-marketing-lab.vercel.app/best-social-media-platforms-for-business",
     siteName: "Pace Digital Marketing Lab • Platform Match",
     images: [
       {
@@ -53,12 +53,12 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "@id": "https://platform-match.vercel.app/best-social-media-platforms-for-business#article",
+      "@id": "https://pace-digital-marketing-lab.vercel.app/best-social-media-platforms-for-business#article",
       "headline": "Find the Best Social Media Platform for Your Business",
       "name": "Best Social Media Platforms for Business: 2026 Selection Guide",
       "description":
         "Discover the best social media platforms for business in 2026. Use our free decision quiz to compare Instagram, TikTok, Facebook, LinkedIn, YouTube, and Pinterest based on your audience and capacity.",
-      "image": "https://platform-match.vercel.app/images/best-platforms-matrix.png",
+      "image": "https://pace-digital-marketing-lab.vercel.app/images/best-platforms-matrix.png",
       "inLanguage": "en-US",
       "author": {
         "@type": "Person",
@@ -73,19 +73,19 @@ const jsonLd = {
       "publisher": {
         "@type": "EducationalOrganization",
         "name": "Pace University Digital Marketing Lab",
-        "url": "https://platform-match.vercel.app",
+        "url": "https://pace-digital-marketing-lab.vercel.app",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://platform-match.vercel.app/images/davide-cacciuottolo.jpg",
+          "url": "https://pace-digital-marketing-lab.vercel.app/images/davide-cacciuottolo.jpg",
         },
       },
       "datePublished": "2026-01-15T08:00:00+00:00",
       "dateModified": "2026-10-31T12:00:00+00:00",
-      "mainEntityOfPage": "https://platform-match.vercel.app/best-social-media-platforms-for-business",
+      "mainEntityOfPage": "https://pace-digital-marketing-lab.vercel.app/best-social-media-platforms-for-business",
     },
     {
       "@type": "FAQPage",
-      "@id": "https://platform-match.vercel.app/best-social-media-platforms-for-business#faq",
+      "@id": "https://pace-digital-marketing-lab.vercel.app/best-social-media-platforms-for-business#faq",
       "mainEntity": [
         {
           "@type": "Question",

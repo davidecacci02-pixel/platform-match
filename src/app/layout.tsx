@@ -11,7 +11,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://platform-match.vercel.app"),
+  metadataBase: new URL("https://pace-digital-marketing-lab.vercel.app"),
   title: {
     default: "Pace Digital Marketing Lab | Digital Marketing Help for NYC Small Businesses",
     template: "%s | Pace Digital Marketing Lab",

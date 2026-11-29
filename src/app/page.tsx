@@ -38,6 +38,9 @@ export const metadata: Metadata = {
   },
   description:
     "Student-led digital marketing lab at Pace University helping NYC small businesses grow. Free marketing services, student-run projects, and our Platform Match tool.",
+  verification: {
+    google: "ZVJBsODBljifH_c6bi7MfmJmBKSCEv5jxGrmn-RD6lI",
+  },
 };
 
 export default function LabHomePage() {

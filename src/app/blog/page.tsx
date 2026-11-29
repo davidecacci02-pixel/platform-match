@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     "platform match educational resources",
   ],
   alternates: {
-    canonical: "https://platform-match.vercel.app/blog",
+    canonical: "https://pace-digital-marketing-lab.vercel.app/blog",
   },
   openGraph: {
     title: "Pace Marketing Lab Blog | Social Media Selection & Research",
     description:
       "Empirical frameworks, platform decision benchmarks, and actionable workflows engineered by Pace University marketing researchers.",
-    url: "https://platform-match.vercel.app/blog",
+    url: "https://pace-digital-marketing-lab.vercel.app/blog",
     siteName: "Pace Digital Marketing Lab",
     type: "website",
   },
