@@ -27,6 +27,7 @@ import {
   Sliders,
   Flame,
   Eye,
+  Calendar,
 } from "lucide-react";
 import confetti from "canvas-confetti";
 import { RecommendationEngineResult } from "@/lib/recommendation-engine";
@@ -35,6 +36,7 @@ import { SocialIcon } from "@/components/SocialIcon";
 import { ScoreProgressBar } from "@/components/ScoreProgressBar";
 import { LeadModal } from "@/components/LeadModal";
 import { AskAIConsultant } from "@/components/AskAIConsultant";
+import { GrowthPlanTab } from "@/components/GrowthPlanTab";
 import {
   BusinessDiscovery,
   MarketingAssessmentExtension,
@@ -51,7 +53,7 @@ import {
   clearQuizSession,
 } from "@/lib/session";
 
-type ResultsTab = "channels" | "competitors";
+type ResultsTab = "channels" | "competitors" | "growth_plan";
 
 export default function ResultsPage() {
   const router = useRouter();
@@ -284,29 +286,41 @@ export default function ResultsPage() {
           2. LINKTREE-STYLE SECTION SWITCHER (Tabs eliminate chaotic scrolling!)
           ===================================================================== */}
       <div className="flex items-center justify-center">
-        <div className="p-1.5 bg-white rounded-full border border-slate-200 shadow-sm flex items-center gap-1 max-w-md w-full">
+        <div className="p-1.5 bg-white rounded-3xl sm:rounded-full border border-slate-200 shadow-sm flex flex-wrap sm:flex-nowrap items-center gap-1 max-w-2xl w-full">
           <button
             onClick={() => setActiveTab("channels")}
-            className={`flex-1 py-3 px-4 rounded-full text-xs sm:text-sm font-black transition-all flex items-center justify-center gap-2 ${
+            className={`flex-1 py-3 px-3 sm:px-4 rounded-full text-xs sm:text-sm font-black transition-all flex items-center justify-center gap-2 whitespace-nowrap ${
               activeTab === "channels"
                 ? "bg-[#002D72] text-white shadow-md"
                 : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
             }`}
           >
-            <Target className="w-4 h-4" />
+            <Target className="w-4 h-4 flex-shrink-0" />
             <span>Channel Fit (6)</span>
           </button>
 
           <button
             onClick={() => setActiveTab("competitors")}
-            className={`flex-1 py-3 px-4 rounded-full text-xs sm:text-sm font-black transition-all flex items-center justify-center gap-2 ${
+            className={`flex-1 py-3 px-3 sm:px-4 rounded-full text-xs sm:text-sm font-black transition-all flex items-center justify-center gap-2 whitespace-nowrap ${
               activeTab === "competitors"
                 ? "bg-[#002D72] text-white shadow-md"
                 : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
             }`}
           >
-            <Swords className="w-4 h-4" />
+            <Swords className="w-4 h-4 flex-shrink-0" />
             <span>Competitor Gaps</span>
+          </button>
+
+          <button
+            onClick={() => setActiveTab("growth_plan")}
+            className={`w-full sm:w-auto sm:flex-1 py-3 px-3 sm:px-4 rounded-full text-xs sm:text-sm font-black transition-all flex items-center justify-center gap-2 whitespace-nowrap ${
+              activeTab === "growth_plan"
+                ? "bg-[#002D72] text-white shadow-md"
+                : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
+            }`}
+          >
+            <Calendar className="w-4 h-4 flex-shrink-0" />
+            <span>30-Day Growth Plan</span>
           </button>
         </div>
       </div>
@@ -689,6 +703,18 @@ export default function ResultsPage() {
       )}
 
 
+
+      {/* =====================================================================
+          TAB 3: 30-DAY GROWTH PLAN (Actionable 4-Week Execution Roadmap)
+          ===================================================================== */}
+      {activeTab === "growth_plan" && (
+        <GrowthPlanTab
+          results={results}
+          business={business}
+          extension={extension}
+          strategy={strategy}
+        />
+      )}
 
       {/* =====================================================================
           3. INTERACTIVE AI CONSULTANT (Clean & Non-Intrusive)
